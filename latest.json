@@ -1,13 +1,13 @@
 {
-  "commit": "8d23ed98c9cabc0ddba2bae28c8d852c2b9d267b",
-  "productVersion": "0.1.1",
-  "releaseSequence": "63",
-  "url": "https://github.com/AugustZAD/lunaverse-ide-releases/releases/download/v0.1.1-r63/Lunaverse-0.1.1-r63.zip",
-  "sha256": "d8449ae96637d893d3f52785209044740fd8e2472e55794c7cdbc761f7c0a0e6",
-  "size": 540805481,
-  "timestamp": 1796434617793,
-  "releasePageUrl": "https://github.com/AugustZAD/lunaverse-ide-releases/releases/tag/v0.1.1-r63",
-  "ossUrl": "https://mobai-file.oss-cn-shanghai.aliyuncs.com/ide/macos/Lunaverse-0.1.1-r63.zip",
-  "releaseNotes": "- Large dialogue responses are no longer cut off mid-transfer, and generation or tuning no longer stalls on a full-library rescan, so progress keeps updating on large books.\n- When a line has a single take that matches the current text and voice, it is adopted automatically after generation; you can also adopt many lines in one batch.\n- If prepare-to-publish times out or is still processing, the app now polls progress instead of starting over. Transient upload errors are retried, already uploaded files are skipped by content hash, and an interrupted publish can resume.\n- Missing item images are generated before publish, and successful results are saved directly so edge-cutout checks no longer waste a paid run. Character portrait green-fringe handling is also improved.\n- Covers, backgrounds and other image jobs now default to 1K; the 2K option is removed, and 4K remains available. If cover cleanup changes the canvas size, you are prompted to keep the original.\n- Scripts can now enter a mid-story bad ending. Episode planning, plan review and adaptation guidance were updated, and adaptation now requires the project vault first.\n- Writing guidance now includes the 120 story-affection cap and +1/+2/+3 gains. Author preview settles multi-episode affection with the signed policy.\n- Image prompts no longer use voice-only apparent age for faces. Named or speaking supporting characters also need stage portraits. Narrator voices specified by production are no longer rejected just because they were missing from the first 100 catalog results.\n- The asset video model menu now includes Seedance 2.5.",
-  "releaseNotesZh": "- 对白大包不再中途断连；生成和调音时不再因全书重扫卡住，大书进度会继续更新。\n- 一行只有一条且台词与音色都对得上的对白，生成后会自动采用；也可一次批量采用多句。\n- 发布准备超时或仍在处理时改为查询进度，不再自动重新开始；上传临时失败会重试，已传文件可按内容跳过，中断后可续跑。\n- 道具缺图会在发布前补生成；成功结果直接保存，避免贴边透明校验失败白花钱。立绘绿边处理也改进了。\n- 封面、背景等出图默认改为 1K，不再提供 2K；4K 仍可选。封面清理若改变画布尺寸，会提示保留原图。\n- 剧本支持在正文中途写入坏结局。分集规划、规划评审和改编流程已按新口径更新，改编须先补齐作品设定。\n- 写作指导补充剧情好感 120 上限与加分档位；作者预览按已签名规则结算多集好感。\n- 出图不再把仅供配音的表象年龄写进人脸提示；有名字或台词的配角也需要上台立绘。旁白配音不再因目录前 100 条未命中被误拒。\n- 素材生成的视频模型下拉新增 Seedance 2.5。"
+  "commit": "65ef22f74469e47295aaa9fb314107268e364b38",
+  "productVersion": "0.1.2",
+  "releaseSequence": "64",
+  "url": "https://github.com/AugustZAD/lunaverse-ide-releases/releases/download/v0.1.2-r64/Lunaverse-0.1.2-r64.zip",
+  "sha256": "53db70282876582eb6d9e1290a6073820447973e376ff11dcd94189ce3bdcf47",
+  "size": 550404423,
+  "timestamp": 1796737566980,
+  "releasePageUrl": "https://github.com/AugustZAD/lunaverse-ide-releases/releases/tag/v0.1.2-r64",
+  "ossUrl": "https://mobai-file.oss-cn-shanghai.aliyuncs.com/ide/macos/Lunaverse-0.1.2-r64.zip",
+  "releaseNotes": "- Publishing shows the current step and can be canceled if it stalls. You can retry failed episode packs and reuse materials that are ready.\n- Before uploading, the IDE converts audio to M4A locally. Dialogue uses 48 kbps mono, music uses 96 kbps stereo, and sound effects use 64 kbps mono. The cloud handles conversion when needed.\n- Character designs and outfit portraits now follow the same rules, with consistent references when a character changes clothes.\n- The story video production workflow starts with HappyWan. Aim for 4–20 seconds per clip. Clips of 16–20 seconds get a reminder. The default in book model settings is still standard H3.\n- You can select Seedance 2.5 in the IDE.\n- Standard accounts can now use a personal access token with the command-line tools.\n- Season selection, character matching, and publishing retries now show messages in the IDE language. This release also includes smaller fixes and updated guidance for creation skills.",
+  "releaseNotesZh": "- 发布时能看到当前进度，卡住后可以取消。分集打包失败可以重试，已经准备好的部分会继续使用。\n- 上传前，IDE 会先在本机把音频转成 M4A：台词用 48 kbps 单声道，配乐用 96 kbps 立体声，音效用 64 kbps 单声道。需要时再由云端处理。\n- 人物造型和服装立绘现在按同一套规则制作，同一角色换装时也有一致的参考。\n- 剧情视频制作流程默认用 HappyWan。每条视频建议 4–20 秒，16–20 秒会有提醒。书籍模型设置的默认值仍是标准版 H3。\n- 界面可选 Seedance 2.5。\n- 普通账号也可以用个人访问令牌登录命令行工具。\n- 选季、角色绑定和发布重试的提示会跟随界面语言。另修复了一些小问题，并更新了创作技能说明。"
 }
